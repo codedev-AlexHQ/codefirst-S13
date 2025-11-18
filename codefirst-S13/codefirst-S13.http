@@ -1,0 +1,6 @@
+@codefirst_S13_HostAddress = http://localhost:5122
+
+GET {{codefirst_S13_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
